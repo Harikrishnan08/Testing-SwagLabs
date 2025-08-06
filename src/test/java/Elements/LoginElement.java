@@ -20,6 +20,7 @@ public class LoginElement {
 	
 	public void setUsername(String username1) {
 		username.sendKeys(username1);
+		Thread.sleep(2000);
 	}
 	
 	
