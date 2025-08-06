@@ -23,6 +23,8 @@ public class BrowserFactory {
 			
 			System.setProperty("webdriver.edge.driver", "C:\\Users\\harikrishnan.b\\Downloads\\edgedriver_win64\\msedgedriver.exe");
 			driver = new EdgeDriver();
+			Thread.sleep(3000);
+			System.out.println("Hiii i have chnaged the code !");
 		
 		}
 		else {
