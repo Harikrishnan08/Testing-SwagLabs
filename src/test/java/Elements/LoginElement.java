@@ -14,8 +14,8 @@ public class LoginElement {
 	@FindBy(id="password")
 	WebElement password;
 	
-	@FindBy(id="login-button")
-	WebElement loginbutton;
+//	@FindBy(id="login-button")
+//	WebElement loginbutton;
 	
 	
 	public void setUsername(String username1) {
