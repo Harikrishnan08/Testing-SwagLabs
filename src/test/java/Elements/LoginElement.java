@@ -4,7 +4,7 @@ import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
 import org.openqa.selenium.support.FindBy;
  
-public class LoginElement {
+public class LoginElement throws IOException {
 	
 	WebDriver driver;
 	
@@ -30,7 +30,7 @@ public class LoginElement {
 	public void setLoginButton() {
 		loginbutton.click();
 	}
- 
+ Thread.sleep(2000);
 
 }
 		
