@@ -11,7 +11,7 @@ public class LoginElement {
 	@FindBy(id="user-name")
 	WebElement username;
 	
-	@FindBy(id="password")
+	@FindBy(id="pass")
 	WebElement password;
 	
 	@FindBy(id="login-button")
